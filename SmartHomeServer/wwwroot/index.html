@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hung_Bruh's Smart Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <h1 id="home-title">Trang chủ SmartHome <i class="fas fa-chevron-down"></i></h1>
+                <p>Nhiệt độ hiện tại: <span id="current-temp-total">28.5</span>°C</p>
+            </div>
+            <div class="header-right">
+                <i class="fas fa-plus icon-btn"></i>
+                <i class="fas fa-bell icon-btn"></i>
+                <i id="theme-toggle" class="fas fa-moon icon-btn theme-switch"></i>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="device-list">
+                <h2>Thiết bị yêu thích <i class="fas fa-pencil-alt icon-edit"></i></h2>
+                <div class="device-cards">
+                    <div class="device-card sensor-card">
+                        <div class="card-left">
+                            <i class="fas fa-thermometer-half"></i>
+                            <div class="device-info">
+                                <h3>Nhiệt độ</h3>
+                                <p>Cảm biến <span class="badge">Live</span></p>
+                            </div>
+                        </div>
+                        <div class="card-right">
+                            <p class="status-value"><span id="sensor-temp">28.5</span>°C</p>
+                        </div>
+                    </div>
+
+                    <div class="device-card sensor-card">
+                        <div class="card-left">
+                            <i class="fas fa-tint"></i>
+                            <div class="device-info">
+                                <h3>Độ ẩm</h3>
+                                <p>Cảm biến <span class="badge">Live</span></p>
+                            </div>
+                        </div>
+                        <div class="card-right">
+                            <p class="status-value"><span id="sensor-humi">65</span>%</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section class="routines">
+                <header>
+                    <h3>Smart Routines</h3>
+                    <i class="fas fa-chevron-right icon-edit"></i>
+                </header>
+                <div class="routine-btns">
+                    <button class="routine-btn active"><i class="fas fa-clock"></i> Khám phá Routin...</button>
+                    <button class="routine-btn actuator-btn"><i class="fas fa-lightbulb"></i> Bật Đèn</button>
+                    <button class="routine-btn actuator-btn"><i class="fas fa-fan"></i> Bật Quạt</button>
+                </div>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active"><i class="fas fa-home"></i> <span>Nhà</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-desktop"></i> <span>Thiết bị</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-wrench"></i> <span>Bảo dưỡng</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-bars"></i> <span>Menu</span></a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
